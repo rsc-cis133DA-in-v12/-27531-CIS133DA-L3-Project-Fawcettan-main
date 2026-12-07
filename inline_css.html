@@ -13,9 +13,11 @@
   <title>Ashley's Inline CSS Page</title>
 </head>
 <body>
-    <header>
-       <h1>Applying Inline CSS</h1>
-        <p><i>A mind once stretched by a new idea never regains its original dimensions.</i></p>
+    <header style="text-align: center;">
+       <!-- If Arial is unavailable, Helvetica will be used. If Helvetica is unavailable, the browser will use a sans-serif font. -->
+      <h1 style="color: #008080; font-size: 32px; font-family: Arial, Helvetica, sans-serif;">Applying Inline CSS</h1>
+       <!-- Font weight can use keywords, numeric values, or relative values. -->
+        <p style="font-weight: bold;"><i>A mind once stretched by a new idea never regains its original dimensions.</i></p>
        <!--
 <nav>
     <a href="#">Placeholder Link</a>
@@ -24,14 +26,14 @@
     </header>
 
     <main>
-        <h2>Font Families</h2>
-<p>Font families include serif, sans-serif, and monospace. Serif fonts have small decorative strokes on the ends of letters. Sans-serif fonts do not have these extra strokes and have a clean appearance. Monospace fonts give every character the same amount of horizontal space.</p>
+       <h2 style="color: green;">Font Families</h2>
+<p style="font: 1.2em Arial, Helvetica, sans-serif;">Font families include serif, sans-serif, and monospace. Serif fonts have small decorative strokes on the ends of letters. Sans-serif fonts do not have these extra strokes and have a clean appearance. Monospace fonts give every character the same amount of horizontal space.</p>
 
-<h2>Color Methods</h2>
-<p>There are different ways to specify colors in CSS, including color names, hexadecimal values, and RGB values. Color names use words like red or blue. Hexadecimal colors use a combination of numbers and letters. RGB colors use red, green, and blue values to create different colors.</p>
+<h2 style="color: rgb(70, 130, 180);">Color Methods</h2>
+<p style="font: italic 18px monospace;">There are different ways to specify colors in CSS, including color names, hexadecimal values, and RGB values. Color names use words like red or blue. Hexadecimal colors use a combination of numbers and letters. RGB colors use red, green, and blue values to create different colors.</p>
        <p>There are different ways to specify colors in CSS, including color names, hexadecimal values, and RGB values. Color names use words like red or blue. Hexadecimal colors use a combination of numbers and letters. RGB colors use red, green, and blue values to create different colors.</p>
 
-    <footer>
+    <footer style="text-align: right;">
         <p>Copyright by Ashley F. © 2026</p>
     </footer>
 </body>
